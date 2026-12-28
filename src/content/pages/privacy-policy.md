@@ -4,6 +4,10 @@ description: "Who we are Suggested text: Our website address is: https://webmark
 updatedDate: 2023-01-13
 ---
 
+## Mesure d'audience
+
+Ce site utilise une solution de mesure d'audience qui ne dépose aucun cookie tiers. Les données collectées servent uniquement à des statistiques de fréquentation.
+
 ## Who we are
 
 **Suggested text:** Our website address is: https://webmark-up.com.

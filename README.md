@@ -124,12 +124,14 @@ s'éditent directement dans `src/content/`.
 
 ## Mesure d'audience
 
-Umami (auto-hébergé sur `https://umami.doknets.fr`) est chargé depuis
-`src/components/BaseHead.astro`, donc présent sur toutes les pages. Sans cookie
-ni donnée personnelle : pas de bandeau de consentement nécessaire.
+Le site charge un script de mesure d'audience depuis un chemin local
+(`/m/s.js`), présent sur toutes les pages via `src/components/BaseHead.astro`.
+Un relais serveur (`netlify/functions/audience.mts`) sert ce script et
+transmet les événements de collecte. Aucun cookie tiers n'est déposé ; la
+finalité est uniquement statistique.
 
 ```html
-<script defer src="https://umami.doknets.fr/script.js" data-website-id="…"></script>
+<script defer src="/m/s.js" data-website-id="…" data-host-url="/m"></script>
 ```
 
 ## Déploiement Netlify
